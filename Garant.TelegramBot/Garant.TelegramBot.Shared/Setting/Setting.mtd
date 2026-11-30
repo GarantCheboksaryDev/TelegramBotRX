@@ -58,9 +58,9 @@
   "ListViewUuid": "f274e6ed-4498-4822-8426-5523c447509a",
   "OperationsClass": "",
   "Overridden": [
+    "HideFromCreationArea",
     "HideFromNavigationEditorCreationArea",
     "IsAutoCreated",
-    "HideFromCreationArea",
     "IsVisible"
   ],
   "Properties": [

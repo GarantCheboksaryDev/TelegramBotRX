@@ -144,7 +144,7 @@
         }
       ],
       "ReturnType": "global::System.Collections.Generic.List<global::Garant.TelegramBot.Structures.Module.IEntityInfo>",
-      "ReturnTypeFullName": "System.Collections.Generic.List",
+      "ReturnTypeFullName": "System.Collections.Generic.List`1[[Garant.TelegramBot.Structures.Module.IEntityInfo]]",
       "WebApiRequestType": "Get"
     },
     {
@@ -173,7 +173,7 @@
     {
       "Name": "GetDocumentTypes",
       "ReturnType": "global::System.Collections.Generic.List<global::Garant.TelegramBot.Structures.Module.IEntityInfo>",
-      "ReturnTypeFullName": "System.Collections.Generic.List",
+      "ReturnTypeFullName": "System.Collections.Generic.List`1[[Garant.TelegramBot.Structures.Module.IEntityInfo]]",
       "WebApiRequestType": "Get"
     },
     {

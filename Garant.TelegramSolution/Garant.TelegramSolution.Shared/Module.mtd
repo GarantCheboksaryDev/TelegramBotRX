@@ -33,9 +33,11 @@
   "IsolatedNamespace": "Garant.TelegramSolution.Isolated",
   "IsVisible": false,
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "Garant",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Garant.TelegramSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Garant.TelegramSolution.Server",
   "ServerNamespace": "Garant.TelegramSolution.Server",
   "SharedAssemblyName": "Garant.TelegramSolution.Shared",
@@ -46,7 +48,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
